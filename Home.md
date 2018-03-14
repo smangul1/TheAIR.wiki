@@ -9,9 +9,12 @@ TheAIR has one of the largest collection of CDR3 sequences (n=3.6 million) and t
 
 ## Quick Start
 
+We have characterized the individual immunoglobulin repertoires using the following measured:
+  
 
-
-distinct clonotypes by the total number of raw RNA-Seq reads, which we call number of clonotypes per one million raw RNA-Seq reads (CPM). 
+* Number of distinct clonotypes per one million raw RNA-Seq reads (CPM)
+* Number of Ig-derived reads per one million raw RNA-Seq reads (igRPM)
+* Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances ()
 
 
 # Preprint
