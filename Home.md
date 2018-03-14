@@ -12,14 +12,14 @@ TheAIR has one of the largest collection of CDR3 sequences (n=3.6 million) and t
 We have characterized the individual immunoglobulin repertoires using the following measured:
   
 ```
-- Number of distinct clonotypes per one million raw RNA-Seq reads (CPM)
+Number of distinct clonotypes per one million raw RNA-Seq reads (CPM)
 ```
 ```
-- Number of Ig-derived reads per one million raw RNA-Seq reads (igRPM)
+Number of Ig-derived reads per one million raw RNA-Seq reads (igRPM)
 ```
 
 ```
-- Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances (immune.diversity)
+Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances (immune.diversity)
 ```
 Individual Ig repetoires per sample per tissue
 * [TheAIR.CDR3.IGH.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGH.csv)
