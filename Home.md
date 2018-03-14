@@ -1,6 +1,6 @@
 # TheAIR : The Atlas of Immunoglobulin Repertoires 
 
-![](https://github.com/smangul1/TheAIR/blob/master/TheAIR.logo.jpg)
+![](https://github.com/smangul1/TheAIR/blob/master/TheAIR.logo.png)
 
 TheAIR is a collection of immunoglobulin (Ig) clonotypes across 
 
