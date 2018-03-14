@@ -21,8 +21,8 @@ Individual Ig repetoires per sample per tissue
 * [TheAIR.CDR3.IGK.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGK.csv)
 * [TheAIR.CDR3.IGL.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGL.csv)
 
-
-
+# TheAIR
+Use the sidebar on the right to explore TheAIR.
 
 # Preprint
 
