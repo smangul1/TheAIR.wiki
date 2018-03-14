@@ -31,7 +31,7 @@ Mangul, Serghei, et al. ["Profiling adaptive immune repertoires across multiple 
 
 # Presentations
 
-Slides from my talk at ASHG 2017 are available [here](https://sergheimangul.files.wordpress.com/2017/07/ashg_2017_public.pdf)
+Slides from my talk at ASHG 2017 are available [here](https://sergheimangul.files.wordpress.com/2017/10/ashg_2017_public.pdf)
 
 
 # Contact 
