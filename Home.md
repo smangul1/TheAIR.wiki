@@ -16,6 +16,11 @@ We have characterized the individual immunoglobulin repertoires using the follow
 * Number of Ig-derived reads per one million raw RNA-Seq reads (igRPM)
 * Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances (immune.diversity)
 
+Individual Ig repetoires per sample per tissue
+* [TheAIR.CDR3.IGH.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGH.csv)
+* [TheAIR.CDR3.IGK.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGK.csv)
+* [TheAIR.CDR3.IGL.csv](https://github.com/smangul1/TheAIR/blob/master/TheAIR.CDR3.IGL.csv)
+
 
 
 
