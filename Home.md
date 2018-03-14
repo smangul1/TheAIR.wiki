@@ -14,7 +14,9 @@ We have characterized the individual immunoglobulin repertoires using the follow
 
 * Number of distinct clonotypes per one million raw RNA-Seq reads (CPM)
 * Number of Ig-derived reads per one million raw RNA-Seq reads (igRPM)
-* Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances ()
+* Immune diversity measured by Shannon entropy. This takes into account both the number of distinct clonotypes and their relative abundances (immune.diversity)
+
+
 
 
 # Preprint
